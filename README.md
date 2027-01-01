@@ -76,6 +76,7 @@ Contributions are always welcome! Please feel free to send me [pull requests](ht
 - **[Brightway2](https://brightway.dev/)** - Python-based framework for advanced LCA modeling.
 - **[ecoinvent](https://www.ecoinvent.org/)** - One of the leading life cycle inventory databases, compatible with major LCA tools.
 - **[Volca](https://volca.run)** - Open-source toolkit for inspecting and working with life-cycle inventory databases, with CLI, desktop, API/server, Python, and MCP interfaces.
+- **[EU Packaging EPR Toolkit (TareLedger)](https://github.com/ww1049282751/eu-packaging-epr-toolkit)** - Open-source MIT CLI and open JSON reference datasets (EU 97/129/EC material codes, DE LUCID, FR CITEO, EU PPWR) for deterministic packaging material-flow and weight-balance calculations (browser-local companion at [tareledger.crisplo.com](https://tareledger.crisplo.com)).
 
 ### Databases
 
